@@ -1,0 +1,39 @@
+.action1{
+    width: 30vw;
+    height: 70vh;
+    border: 1px solid rgb(220, 205, 205);
+    margin: auto;
+    position: relative;
+    top: 100px;
+    display: grid;
+    gap: 5px;
+    padding: 20px;
+}
+.action1>.calculator{
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+}
+.action1>.calculator>button{
+    width: 25%;
+   font-size: 20px;
+   border: none;
+}
+.action1>.calculator>input{
+ width: 100%;
+ font-size: 40px;
+ text-align: end;
+ outline:none ;
+ padding-right: 10px;
+}
+.action1>.calculator>button.evaluate{
+    color: rgb(214, 214, 237);
+    background-color: rgb(26, 26, 68);
+}
+.action1>.calculator>button:hover{
+    background-color: rgb(226, 124, 69);
+}
+.action1>.calculator>button.evaluate:hover{
+    background-color: rgb(65, 65, 167);
+    font-size: 30px;
+}
